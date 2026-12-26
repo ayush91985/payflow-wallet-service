@@ -1,0 +1,8 @@
+# Explicit opt-in fallback, not automatic failover. Single app instance only.
+spring:
+  cache:
+    type: simple
+management:
+  health:
+    redis:
+      enabled: false
